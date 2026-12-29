@@ -1,0 +1,17 @@
+[project]
+name = "earshot"
+version = "0.1.0"
+description = "Lets somebody who cannot hear judge sound: measurements, pictures and blind comparisons of audio files"
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "soundfile", "pillow"]
+
+
+[project.scripts]
+earshot = "earshot.cli:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["earshot"]

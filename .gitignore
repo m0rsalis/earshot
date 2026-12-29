@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.venv/
+out/
+.DS_Store
+*.wav
+*.m4a
+*.mp3
+*.flac
+*.ogg
